@@ -10,6 +10,6 @@
 
   <br>
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=trkwm&theme=tokyo-night&hide_border=true" />
+  <img width="95%" src="https://gitshine.com/graph?username=trkwm&theme=tokyo-night&hide_border=true" />
 
 </div>
